@@ -1,0 +1,1 @@
+</main><footer><div><b>KOPI BENU OFFICIAL</b><p>Secangkir kopi, lebih dekat tanpa antre.</p></div><small>© <?= date('Y') ?> Kopi Benu Official · Website UMKM Coffee Shop</small></footer><script src="assets/app.js"></script></body></html>
